@@ -1,11 +1,16 @@
 jisuanji/.qtcreator/
 jisuanji/build/
 jisuanji/dist/
+jisuanji/out/
+.vs/
 
 # CMake and Qt Creator user/build artifacts
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 Makefile
+out/
+build/
+dist/
 *.user
 *.user.*
