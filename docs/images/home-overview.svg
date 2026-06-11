@@ -1,0 +1,43 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI 编程学习助手学习概览页展示图">
+  <rect width="1280" height="720" fill="#f5f7fb"/>
+  <rect x="0" y="0" width="210" height="720" fill="#18202f"/>
+  <text x="28" y="58" fill="#ffffff" font-size="22" font-family="Microsoft YaHei, Arial" font-weight="700">QT_AI</text>
+  <rect x="0" y="96" width="210" height="48" fill="#2f80ed"/>
+  <text x="28" y="127" fill="#ffffff" font-size="16" font-family="Microsoft YaHei, Arial">学习概览</text>
+  <text x="28" y="184" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">面试刷题</text>
+  <text x="28" y="238" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">AI 代码诊断</text>
+  <text x="28" y="292" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">历史记录</text>
+
+  <text x="250" y="62" fill="#18202f" font-size="30" font-family="Microsoft YaHei, Arial" font-weight="700">AI 编程学习与代码诊断助手</text>
+  <text x="250" y="96" fill="#5d6b82" font-size="16" font-family="Microsoft YaHei, Arial">本地题库 + SQLite 学习记录 + 云端/演示模式 AI 分析</text>
+
+  <g font-family="Microsoft YaHei, Arial">
+    <rect x="250" y="132" width="220" height="118" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+    <text x="335" y="168" text-anchor="middle" fill="#5d6b82" font-size="16">练习次数</text>
+    <text x="360" y="218" text-anchor="middle" fill="#18202f" font-size="36" font-weight="700">24</text>
+    <rect x="494" y="132" width="220" height="118" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+    <text x="604" y="168" text-anchor="middle" fill="#5d6b82" font-size="16">正确率</text>
+    <text x="604" y="218" text-anchor="middle" fill="#18202f" font-size="36" font-weight="700">78.5%</text>
+    <rect x="738" y="132" width="220" height="118" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+    <text x="848" y="168" text-anchor="middle" fill="#5d6b82" font-size="16">诊断次数</text>
+    <text x="848" y="218" text-anchor="middle" fill="#18202f" font-size="36" font-weight="700">9</text>
+    <rect x="982" y="132" width="220" height="118" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+    <text x="1092" y="168" text-anchor="middle" fill="#5d6b82" font-size="16">薄弱分类</text>
+    <text x="1092" y="218" text-anchor="middle" fill="#18202f" font-size="30" font-weight="700">数据库</text>
+  </g>
+
+  <rect x="250" y="282" width="952" height="150" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+  <text x="278" y="322" fill="#18202f" font-size="20" font-family="Microsoft YaHei, Arial" font-weight="700">AI API 设置</text>
+  <rect x="278" y="350" width="540" height="34" rx="5" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="292" y="372" fill="#5d6b82" font-size="14" font-family="Microsoft YaHei, Arial">https://api.openai.com/v1/chat/completions</text>
+  <rect x="842" y="350" width="170" height="34" rx="5" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="858" y="372" fill="#5d6b82" font-size="14" font-family="Microsoft YaHei, Arial">gpt-4.1-mini</text>
+  <rect x="1028" y="350" width="130" height="34" rx="5" fill="#2f80ed"/>
+  <text x="1093" y="372" text-anchor="middle" fill="#ffffff" font-size="14" font-family="Microsoft YaHei, Arial">保存设置</text>
+
+  <rect x="250" y="462" width="952" height="196" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+  <text x="278" y="502" fill="#18202f" font-size="20" font-family="Microsoft YaHei, Arial" font-weight="700">AI 学习建议</text>
+  <text x="278" y="540" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">1. 当前薄弱点集中在数据库索引和事务隔离。</text>
+  <text x="278" y="574" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">2. 未来 3 天优先复盘错题，再做同类变体题。</text>
+  <text x="278" y="608" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">3. 练习时补充复杂度、边界条件和面试表达。</text>
+</svg>

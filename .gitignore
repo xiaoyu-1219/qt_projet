@@ -2,6 +2,8 @@ jisuanji/.qtcreator/
 jisuanji/build/
 jisuanji/dist/
 jisuanji/out/
+QT_AI/.qtcreator/
+QT_AI/build/
 .vs/
 
 # CMake and Qt Creator user/build artifacts
@@ -14,3 +16,5 @@ build/
 dist/
 *.user
 *.user.*
+*.db
+*.sqlite

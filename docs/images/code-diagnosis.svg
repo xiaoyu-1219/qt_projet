@@ -1,0 +1,41 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI 代码诊断页展示图">
+  <rect width="1280" height="720" fill="#f5f7fb"/>
+  <rect x="0" y="0" width="210" height="720" fill="#18202f"/>
+  <text x="28" y="58" fill="#ffffff" font-size="22" font-family="Microsoft YaHei, Arial" font-weight="700">QT_AI</text>
+  <text x="28" y="127" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">学习概览</text>
+  <text x="28" y="181" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">面试刷题</text>
+  <rect x="0" y="204" width="210" height="48" fill="#2f80ed"/>
+  <text x="28" y="235" fill="#ffffff" font-size="16" font-family="Microsoft YaHei, Arial">AI 代码诊断</text>
+  <text x="28" y="292" fill="#dfe7f3" font-size="16" font-family="Microsoft YaHei, Arial">历史记录</text>
+
+  <text x="250" y="62" fill="#18202f" font-size="30" font-family="Microsoft YaHei, Arial" font-weight="700">AI 代码诊断</text>
+  <rect x="250" y="92" width="145" height="36" rx="5" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="270" y="115" fill="#344054" font-size="15" font-family="Microsoft YaHei, Arial">语言：C++</text>
+  <rect x="412" y="92" width="126" height="36" rx="5" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="475" y="115" text-anchor="middle" fill="#344054" font-size="15" font-family="Microsoft YaHei, Arial">填入示例代码</text>
+  <rect x="554" y="92" width="110" height="36" rx="5" fill="#2f80ed"/>
+  <text x="609" y="115" text-anchor="middle" fill="#ffffff" font-size="15" font-family="Microsoft YaHei, Arial">开始诊断</text>
+
+  <rect x="250" y="152" width="460" height="510" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+  <text x="278" y="194" fill="#18202f" font-size="18" font-family="Microsoft YaHei, Arial" font-weight="700">代码</text>
+  <rect x="278" y="214" width="404" height="300" rx="5" fill="#101828"/>
+  <text x="300" y="250" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">int binarySearch(vector&lt;int&gt;&amp; nums, int target) {</text>
+  <text x="300" y="278" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">  int left = 0, right = nums.size();</text>
+  <text x="300" y="306" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">  while (left &lt;= right) {</text>
+  <text x="300" y="334" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">    int mid = (left + right) / 2;</text>
+  <text x="300" y="362" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">    if (nums[mid] == target) return mid;</text>
+  <text x="300" y="390" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">  }</text>
+  <text x="300" y="418" fill="#e6edf3" font-size="14" font-family="Consolas, monospace">}</text>
+  <text x="278" y="552" fill="#18202f" font-size="18" font-family="Microsoft YaHei, Arial" font-weight="700">问题描述</text>
+  <rect x="278" y="570" width="404" height="54" rx="5" fill="#ffffff" stroke="#cfd8e3"/>
+  <text x="296" y="602" fill="#667085" font-size="14" font-family="Microsoft YaHei, Arial">某些输入下会越界，请帮我定位问题。</text>
+
+  <rect x="734" y="152" width="468" height="510" rx="8" fill="#ffffff" stroke="#dce3ee"/>
+  <text x="764" y="194" fill="#18202f" font-size="20" font-family="Microsoft YaHei, Arial" font-weight="700">诊断结果</text>
+  <text x="764" y="238" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">1. 问题定位：right 初始化为 nums.size()，</text>
+  <text x="784" y="268" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">配合 left &lt;= right 可能访问 nums[size]。</text>
+  <text x="764" y="316" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">2. 修改建议：使用左闭右开区间，</text>
+  <text x="784" y="346" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">循环条件改为 left &lt; right。</text>
+  <text x="764" y="394" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">3. 优化方向：补充空数组、单元素、</text>
+  <text x="784" y="424" fill="#344054" font-size="16" font-family="Microsoft YaHei, Arial">目标不存在等测试用例。</text>
+</svg>
