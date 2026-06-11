@@ -1,0 +1,43 @@
+# CMake / Qt Creator build output
+build/
+build-*/
+**/build/
+**/build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Qt Creator local settings
+.qtcreator/
+*.user
+*.user.*
+.qtc_clangd/
+
+# Generated Qt files
+*_autogen/
+.qt/
+.rcc/
+qmltypes/
+meta_types/
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS files
+Thumbs.db
+.DS_Store
