@@ -2,6 +2,10 @@
 
 本项目是一个基于 STM32 Linux 与 Qt 的智能设备监控与诊断示例系统。整体采用 TCP 客户端/服务端架构：STM32MP157 开发板运行 TCP 服务端，电脑端运行 Qt/QML 客户端。当前没有外接传感器时，服务端通过模拟数据完成实时监控、阈值诊断和报警推送，后续可以把模拟数据替换为真实传感器采集逻辑。
 
+![系统架构图](docs/images/system-architecture.svg)
+
+![客户端界面示意图](docs/images/client-dashboard-preview.svg)
+
 ## 项目结构
 
 ```text
@@ -16,6 +20,7 @@
 │   ├── TcpMonitorClient.h
 │   └── TcpMonitorClient.cpp
 ├── qt-linux-server.service   # Linux systemd 开机自启动服务
+├── docs/images/              # README 展示图片
 ├── .gitignore
 └── README.md
 ```
